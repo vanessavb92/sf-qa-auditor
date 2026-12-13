@@ -1,0 +1,5 @@
+.DS_Store
+.env
+*.log
+context/metadata/*.json
+!context/metadata/.gitkeep
