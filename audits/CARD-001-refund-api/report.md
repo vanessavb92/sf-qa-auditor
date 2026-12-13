@@ -47,4 +47,3 @@
   - **Validação Técnica (SOQL/Log):** `SELECT Id, CaseNumber, CreatedDate FROM Case WHERE AccountId = '<ACCOUNT_ID>' ORDER BY CreatedDate DESC LIMIT 5`
   - **Resultado esperado:** Apenas 1 `Case` persistido no banco; segunda chamada tratada conforme política de idempotência definida (sem erro 500 nem duplicidade).
   - **Resultado obtido:** [A preencher na execução]
-  
