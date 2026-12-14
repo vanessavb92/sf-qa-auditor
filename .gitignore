@@ -3,3 +3,5 @@
 *.log
 context/metadata/*.json
 !context/metadata/.gitkeep
+
+node_modules/

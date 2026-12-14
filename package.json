@@ -1,0 +1,24 @@
+{
+  "name": "sf-qa-auditor",
+  "version": "1.0.0",
+  "description": "Arquitetura de **Núcleo de Auditoria Read-Only (Gatekeeper)** baseada em IA para Engenharia de Qualidade em **Salesforce**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vanessavb92/sf-qa-auditor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vanessavb92/sf-qa-auditor/issues"
+  },
+  "homepage": "https://github.com/vanessavb92/sf-qa-auditor#readme",
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}
